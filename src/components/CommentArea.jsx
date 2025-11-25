@@ -46,9 +46,8 @@ const CommentArea = ({ bookAsin }) => {
     <>
       {allComments.map((el) => {
         return (
-          <div className="d-flex justify-content-center">
+          <div className="d-flex justify-content-center" key={el._id}>
             <p
-              key={el._id}
               className="text-start"
               style={{ width: "330px", textWrap: "balance" }}>
               Autore: {el.author} | {el.comment} | {el.rate}
